@@ -3,12 +3,12 @@
     {
       "name": "JavaScript",
       "bytes": 556242,
-      "pct": 44.5
+      "pct": 44.6
     },
     {
       "name": "HTML",
       "bytes": 481622,
-      "pct": 38.5
+      "pct": 38.6
     },
     {
       "name": "Python",
@@ -17,13 +17,13 @@
     },
     {
       "name": "Svelte",
-      "bytes": 66369,
+      "bytes": 66628,
       "pct": 5.3
     },
     {
       "name": "TypeScript",
-      "bytes": 24390,
-      "pct": 2.0
+      "bytes": 21918,
+      "pct": 1.8
     },
     {
       "name": "Other",
@@ -31,5 +31,5 @@
       "pct": 2.0
     }
   ],
-  "last_updated": "2026-11-23"
+  "last_updated": "2026-11-30"
 }
